@@ -13,6 +13,10 @@ import shutil
 import sys
 from pathlib import Path
 
+# The bind receipt filename is fixed by the race rules; keep it in one
+# place so the source lookup and the copy target can never drift apart.
+RECEIPT_NAME = "PREDICTED.json"
+
 
 def resolve_source(bot_dir: Path) -> Path:
     """Return the PREDICTED.json to copy, preferring the bot directory.
@@ -20,10 +24,10 @@ def resolve_source(bot_dir: Path) -> Path:
     Falls back to the directory containing this script, which is where the
     receipt lives in the repository layout.
     """
-    candidate = bot_dir / "PREDICTED.json"
+    candidate = bot_dir / RECEIPT_NAME
     if candidate.is_file():
         return candidate
-    return Path(__file__).resolve().parent / "PREDICTED.json"
+    return Path(__file__).resolve().parent / RECEIPT_NAME
 
 
 def main() -> int:
@@ -35,7 +39,7 @@ def main() -> int:
         return 1
     try:
         output_dir.mkdir(parents=True, exist_ok=True)
-        shutil.copyfile(source, output_dir / "PREDICTED.json")
+        shutil.copyfile(source, output_dir / RECEIPT_NAME)
     except OSError as exc:
         print(f"could not copy PREDICTED.json: {exc}", file=sys.stderr)
         return 1
