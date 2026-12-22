@@ -1,8 +1,8 @@
 # predicted-crypto-race-02 — Quiet Carry
 
-![make.fun](https://make.fun/badge/predicted-crypto-race-02.svg)
-![rank](https://make.fun/badge/predicted-crypto-race-02/Joppy26/predicted-crypto-race-02/rank.svg)
-![reward](https://make.fun/badge/predicted-crypto-race-02/Joppy26/predicted-crypto-race-02/reward.svg)
+[![make.fun](https://make.fun/badge/predicted-crypto-race-02.svg)](https://make.fun/bounty/predicted-crypto-race-02?utm_source=github&utm_medium=readme&utm_campaign=predicted-crypto-race-02)
+[![rank](https://make.fun/badge/predicted-crypto-race-02/Joppy26/predicted-crypto-race-02/rank.svg)](https://make.fun/bounty/predicted-crypto-race-02/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-crypto-race-02)
+[![reward](https://make.fun/badge/predicted-crypto-race-02/Joppy26/predicted-crypto-race-02/reward.svg)](https://make.fun/bounty/predicted-crypto-race-02?utm_source=github&utm_medium=readme&utm_campaign=predicted-crypto-race-02)
 
 Bounty: https://make.fun/bounty/predicted-crypto-race-02
 
